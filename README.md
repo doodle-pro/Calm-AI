@@ -1,6 +1,6 @@
 # Calm AI
 
-**Calm AI** is a multi-module research & demo project built during DSU Hack 2.0. It combines **computer vision, EEG data, and sensor-based analysis** to explore how technology can measure and improve focus, attention, and emotional awareness. The project is aimed at building smarter tools for understanding human attention and affective states using webcams, sensors, and EEG signals.
+**Calm AI** is a multi-module research & demo project. It combines **computer vision, EEG data, and sensor-based analysis** to explore how technology can measure and improve focus, attention, and emotional awareness. The project is aimed at building smarter tools for understanding human attention and affective states using webcams, sensors, and EEG signals.
 
 > ⚡ This README is detailed for developers, contributors, and researchers who want to set up, run, and extend the project.
 
