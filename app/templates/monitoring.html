@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PieceOfMind — Monitoring</title>
+  <script>try{var s=JSON.parse(localStorage.getItem('pm:data:v1'))||{};document.documentElement.setAttribute('data-theme',s.theme||'dark');document.documentElement.setAttribute('data-reduced-motion',s.reducedMotion?'reduce':'no-preference');}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="thin-ribbon">Trimodal Sensing — choose a source<button class="ribbon-close" aria-label="Dismiss">✕</button></div>
+  <div id="animated-bg" aria-hidden="true"></div>
+
+  <header class="sticky-nav">
+    <h1 class="brand"><a href="/">PieceOfMind</a></h1>
+    <nav>
+      <ul>
+  <li><a href="/dashboard">Dashboard</a></li>
+  <li><a href="/monitoring" class="active">Monitoring</a></li>
+  <li><a href="/focus">Focus</a></li>
+  <li><a href="/settings">Settings</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions"><button id="btn-logout" class="btn btn-ghost">Log out</button><button class="theme-toggle">🌓</button></div>
+  </header>
+
+  <main>
+    <section class="monitoring">
+      <h2 data-reveal="left">Trimodal sensing</h2>
+
+      <!-- Step 1: show only sensor buttons -->
+      <div class="trimodal" data-reveal="up" data-magnetic>
+        <div class="pills">
+          <button class="pill" data-sensor="eeg">EEG</button>
+          <button class="pill" data-sensor="keyboard">Keyboard</button>
+          <button class="pill" data-sensor="webcam">Webcam</button>
+          <button class="pill" data-sensor="watch">Apple Watch</button>
+          <button class="pill" data-sensor="activity">Tab/Scroll</button>
+        </div>
+      </div>
+
+      <!-- Step 2: empty message until a sensor is chosen -->
+      <div id="sensor-panel" class="sensor-panel"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> PieceOfMind</p>
+    <nav class="footer-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+  </footer>
+
+  <div class="toast-container"></div>
+
+  <script src="../static/js/app.js?v=8"></script>
+  <script src="../static/js/effects.js?v=8"></script>
+  <script src="../static/js/monitoring.js?v=8"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.clouds.min.js"></script>
+<script src="../static/js/bg-clouds.js"></script>
+
+</body>
+</html>
